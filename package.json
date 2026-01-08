@@ -1,0 +1,23 @@
+{
+  "name": "mpesa-stk-push",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "got": "^14.6.5",
+    "ngrok": "^5.0.0-beta.2",
+    "nodemon": "^3.1.11"
+  }
+}
